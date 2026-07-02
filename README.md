@@ -1,15 +1,3 @@
-```typescript
-const cristian = {
-  name: "Cristian Soto Mancilla",
-  role: "Full Stack Developer & Founder",
-  company: "CristianDev",
-  location: "Concepción, Chile 🇨🇱",
-  focus: "Plataformas web y sistemas a medida para empresas",
-}
-```
-
----
-
 ### Sobre mí
 
 Ingeniero en Informática con base en Concepción, Chile. Me dedico a convertir ideas en productos digitales — desde una landing que convierte hasta un sistema que reemplaza horas de trabajo manual.
