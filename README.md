@@ -1,12 +1,24 @@
-### Sobre mí
+# Cristian Soto Mancilla
 
-Ingeniero en Informática con base en Concepción, Chile. Me dedico a convertir ideas en productos digitales — desde una landing que convierte hasta un sistema que reemplaza horas de trabajo manual.
+**Full-stack developer · Concepción, Chile · Remote worldwide**
 
-Fundé **[CristianDev](https://cristiandev.cl)** para llevar software bien hecho a empresas que lo merecen. Trabajo con stack moderno, entrego con soporte real y construyo cosas que duran.
+I build software for teams that manage bookings, payments, inventory and clinical records. I also take on small fixes, API integrations and ongoing maintenance for existing apps.
 
-> *Código limpio, resultados concretos.*
+[Email me](mailto:contacto@cristiandev.cl) with the page, workflow or bug you need help with. I work by chat and email, so we can agree on scope and review progress across time zones.
 
----
+### Selected work
+
+| Project | What I built |
+| --- | --- |
+| [Prohuella](https://www.cristiandev.cl/proyectos/prohuella) | An equestrian center’s website where visitors can book activities and pay online. |
+| [AndesCORE](https://www.cristiandev.cl/proyectos/andescore) | An ERP for managing inventory and dispatches at Andes-Tec. |
+| [Documed](https://www.cristiandev.cl/proyectos/documed) | A web application for keeping clinical records online. |
+
+### Desarrollo de software a medida
+
+Soy ingeniero en informática y fundador de [CristianDev](https://cristiandev.cl). Trabajo a distancia con empresas y agencias, desde corregir un error en una tienda hasta desarrollar un sistema de gestión completo. Podemos coordinar todo por escrito.
+
+[Cuéntame qué necesitas](mailto:contacto@cristiandev.cl) · [LinkedIn](https://www.linkedin.com/in/cristian-soto-mancilla/)
 
 ### Stack
 
@@ -41,6 +53,6 @@ Fundé **[CristianDev](https://cristiandev.cl)** para llevar software bien hecho
 ### Conecta
 
 [![Web](https://img.shields.io/badge/cristiandev.cl-000?style=flat-square&logo=vercel)](https://cristiandev.cl)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristian-soto-59aa99345/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristian-soto-mancilla/)
 [![Twitter](https://img.shields.io/badge/@crisandru2021-000?style=flat-square&logo=x)](https://twitter.com/crisandru2021)
 [![Email](https://img.shields.io/badge/contacto@cristiandev.cl-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:contacto@cristiandev.cl)
