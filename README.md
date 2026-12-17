@@ -27,6 +27,10 @@ Soy ingeniero en informática y fundador de [CristianDev](https://cristiandev.cl
 
 [Cuéntame qué necesitas](mailto:contacto@cristiandev.cl) · [LinkedIn](https://www.linkedin.com/in/cristian-soto-mancilla/)
 
+### Formación complementaria
+
+[Introducción al Conocimiento de la Ciberseguridad](https://www.life-global.org/certificate/da11bde7-5881-4056-82c3-0f8472354fdb) · HP LIFE · Diciembre de 2026
+
 ### Stack
 
 **Frontend**
