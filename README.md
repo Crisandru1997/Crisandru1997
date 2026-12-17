@@ -6,6 +6,8 @@ I build software for teams that manage bookings, payments, inventory and clinica
 
 [Email me](mailto:contacto@cristiandev.cl) with the page, workflow or bug you need help with. I work by chat and email, so we can agree on scope and review progress across time zones.
 
+[Rising Talent on Upwork](https://www.upwork.com/freelancers/~01a40679541a671d67) · GitHub Developer Program member
+
 ### Selected work
 
 | Project | What I built |
@@ -13,6 +15,11 @@ I build software for teams that manage bookings, payments, inventory and clinica
 | [Prohuella](https://www.cristiandev.cl/proyectos/prohuella) | An equestrian center’s website where visitors can book activities and pay online. |
 | [AndesCORE](https://www.cristiandev.cl/proyectos/andescore) | An ERP for managing inventory and dispatches at Andes-Tec. |
 | [Documed](https://www.cristiandev.cl/proyectos/documed) | A web application for keeping clinical records online. |
+
+### Code and automated checks
+
+- [DocVerify](https://github.com/Crisandru1997/docverify) · Document analysis with Python and React. [Tests](https://github.com/Crisandru1997/docverify/actions/workflows/tests.yml) cover scoring and file validation. [OpenSSF Scorecard](https://scorecard.dev/viewer/?uri=github.com/Crisandru1997/docverify) tracks repository practices.
+- [Java pathfinding](https://github.com/Crisandru1997/juegos-inteligencia) · Three educational projects with [Java 17 builds and route tests](https://github.com/Crisandru1997/juegos-inteligencia/actions/workflows/java.yml).
 
 ### Desarrollo de software a medida
 
